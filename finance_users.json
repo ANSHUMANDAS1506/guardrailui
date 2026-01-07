@@ -1,0 +1,22 @@
+{
+    "root": {
+        "password_hash": "d41ca9b3ff93b24da439c32ab28c24fd03220fbee13d3c4650f20125172ae72d",
+        "email": "root@ex.com",
+        "full_name": "root",
+        "created_at": "2026-01-08T00:24:19.796106",
+        "last_login": "2026-01-08T00:24:45.751688",
+        "portfolio_value": 100000,
+        "watchlist": [
+            "AAPL",
+            "GOOGL",
+            "MSFT",
+            "TSLA",
+            "AMZN"
+        ],
+        "preferences": {
+            "theme": "dark",
+            "default_view": "dashboard",
+            "notifications": true
+        }
+    }
+}
